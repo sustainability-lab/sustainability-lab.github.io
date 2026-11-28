@@ -43,7 +43,7 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.01em !important; }
 .compute p { color: var(--muted); font-family: var(--serif); font-style: italic; }
 .compute-stats div { border-left-color: var(--rule); }
 .compute-stats dt { font-weight: 400; color: var(--ink); }
-.compute-stats div:nth-child(-n+3) dt { color: var(--accent); }
+.compute-stats div:nth-last-child(n+3) dt { color: var(--accent); }
 
 /* page 2 */
 .pi-photo { filter: grayscale(1) sepia(.25) contrast(1.05); border: 1px solid var(--rule); padding: 1.5mm; background: #fffdf8; }

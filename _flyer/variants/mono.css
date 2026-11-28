@@ -45,7 +45,7 @@ h1, h2, h3 { text-transform: uppercase; letter-spacing: -.01em !important; }
 
 .compute { margin-top: 4mm; margin-left: 0; margin-right: 0; padding: 5mm 5mm; background: var(--ink); }
 .compute-stats dt { font-family: var(--mono); font-weight: 500; }
-.compute-stats div:nth-child(-n+3) dt { color: var(--accent); }
+.compute-stats div:nth-last-child(n+3) dt { color: var(--accent); }
 .foot { border-top: 1.5pt solid var(--ink); color: var(--ink); }
 
 /* page 2 */

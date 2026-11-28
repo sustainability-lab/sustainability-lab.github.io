@@ -78,14 +78,14 @@ ul, ol { list-style: none; }
 /* ---------- page 1: compute band ---------- */
 .compute { margin-top: 3mm; background: var(--ink); color: var(--paper); margin-left: calc(-1 * var(--pad-x));
   margin-right: calc(-1 * var(--pad-x)); padding: 6mm var(--pad-x); display: grid;
-  grid-template-columns: 62mm 1fr; column-gap: 8mm; align-items: center; }
+  grid-template-columns: 54mm 1fr; column-gap: 6mm; align-items: center; }
 .compute .kicker { color: #b8bbb3; }
 .compute h2 { color: var(--paper); font-size: 17pt; letter-spacing: -.03em; margin: 1.5mm 0 2mm; }
 .compute p { font-size: 8.5pt; color: #d9dbd4; }
-.compute-stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
-.compute-stats div { border-left: 1px solid #4a4d48; padding-left: 4mm; }
-.compute-stats dt { font-family: var(--heading); font-weight: 700; font-size: 24pt; letter-spacing: -.04em; line-height: 1; }
-.compute-stats div:nth-child(-n+3) dt { color: #ff7a6e; }
+.compute-stats { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+.compute-stats div { border-left: 1px solid #4a4d48; padding-left: 3mm; }
+.compute-stats dt { font-family: var(--heading); font-weight: 700; font-size: 21pt; letter-spacing: -.04em; line-height: 1; }
+.compute-stats div:nth-last-child(n+3) dt { color: #ff7a6e; }  /* GPU counts: every stat except RAM and cores */
 .compute-stats dd { font-size: 8pt; color: #b8bbb3; margin-top: 1mm; }
 
 /* ---------- page 2 ---------- */

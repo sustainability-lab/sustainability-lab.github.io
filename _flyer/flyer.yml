@@ -5,7 +5,7 @@
 #   data/alumni.yml        → PhD graduates and alumni counts
 # This file only says WHAT to show. Build with:  make -C _flyer   (see _flyer/README.md)
 
-updated: October 2026
+updated: November 2026
 design: swiss          # which look `--publish` uses: swiss, or any file name in variants/
 url: sustainability-lab.github.io
 join_url: https://sustainability-lab.github.io/openings.html
@@ -132,10 +132,11 @@ compute:
   note: Shared GPU servers on campus, available to every lab member.
   gpus:
     - { count: 4, model: A100, memory: 80 GB }
+    - { count: 1, model: RTX PRO 6000, memory: 96 GB }
     - { count: 2, model: RTX A5000, memory: 24 GB }
     - { count: 2, model: RTX A4000, memory: 16 GB }
-  ram: 960 GB
-  cores: 112
+  ram: 1152 GB
+  cores: 176
 
 pi:
   name: Prof. Nipun Batra
