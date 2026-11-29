@@ -214,14 +214,14 @@ Our workstations are named after Indian scientists: **Aryabhata** (आर्य�
 
 ### Relative Performance
 
-Measured with our open [gpu-benchmark-suite](https://github.com/nipunbatra/gpu-benchmark-suite) using the same workload definitions on every machine, grouped into **raw compute**, **training**, **inference**, and **data-loading**. Mani's results were measured on 31 August 2026 with the current GB10-compatible Arm64 stack (NVIDIA PyTorch 25.11 and CUDA 13.0); the earlier machines used NVIDIA PyTorch 24.03 and CUDA 12.4. Its results are therefore a useful workload-level comparison, but not a strict common-software-stack comparison. These workloads fit within 12 GB, so they measure speed rather than Mani's distinctive ability to fit much larger models in its 128 GB unified-memory pool. Kalpana, installed in November 2026, has not been benchmarked yet.
+Measured with our open [gpu-benchmark-suite](https://github.com/nipunbatra/gpu-benchmark-suite) using the same workload definitions on every machine, grouped into **raw compute**, **training**, **inference**, and **data-loading**. Mani's results were measured on 31 August 2026 with the current GB10-compatible Arm64 stack (NVIDIA PyTorch 25.11 and CUDA 13.0); the earlier machines used NVIDIA PyTorch 24.03 and CUDA 12.4. Its results are therefore a useful workload-level comparison, but not a strict common-software-stack comparison. These workloads fit within 12 GB, so they measure speed rather than Mani's distinctive ability to fit much larger models in its 128 GB unified-memory pool. Kalpana's results were measured on 29 November 2026 on an otherwise idle machine, outside Docker, with PyTorch 2.11 and CUDA 12.8 (the first CUDA release that supports its Blackwell GPU).
 
 ```{=html}
 <figure class="benchmark-chart">
 <div class="benchmark-chart-scroll" role="region" aria-label="Interactive GPU benchmark chart; scroll horizontally on small screens" tabindex="0">
-<object class="benchmark-chart-object" data="/images/benchmarks.svg" type="image/svg+xml" role="document" title="Interactive comparison of Sustainability Lab GPU benchmarks" aria-describedby="benchmark-chart-caption" width="960" height="1350">
+<object class="benchmark-chart-object" data="/images/benchmarks.svg" type="image/svg+xml" role="document" title="Interactive comparison of Sustainability Lab GPU benchmarks" aria-describedby="benchmark-chart-caption" width="960" height="1494">
 <a href="/images/benchmarks.svg">
-<img src="/images/benchmarks.svg" width="960" height="1350" alt="Six benchmark metrics across Ramanujan, Bhaskar, Sustain, Aryabhata, Vikram, and Mani">
+<img src="/images/benchmarks.svg" width="960" height="1494" alt="Six benchmark metrics across Ramanujan, Bhaskar, Sustain, Aryabhata, Vikram, Mani, and Kalpana">
 </a>
 </object>
 </div>
@@ -233,20 +233,20 @@ Measured with our open [gpu-benchmark-suite](https://github.com/nipunbatra/gpu-b
 ```
 
 <div class="benchmark-table-scroll" role="region" aria-label="GPU benchmark results table; scroll horizontally on small screens" tabindex="0">
-<table id="benchmark-results-table" style="min-width:850px;">
-  <caption class="visually-hidden">Measured benchmark results for the Sustainability Lab's six GPU systems</caption>
-  <tr><th>Benchmark</th><th>Ramanujan</th><th>Bhaskar</th><th>Sustain</th><th>Aryabhata</th><th>Vikram</th><th>Mani</th></tr>
-  <tr><td>GPU</td><td>A100-SXM4-80GB</td><td>RTX A5000</td><td>RTX A4000</td><td>TITAN Xp</td><td>RTX A2000</td><td>GB10 (integrated Blackwell)</td></tr>
-  <tr><td>Raw compute (TFLOPS, fp16)</td><td><b>269.7</b></td><td>89.2</td><td>61.3</td><td>8.7</td><td>26.4</td><td>96.2</td></tr>
-  <tr><td>Training — ResNet50 (img/s)</td><td><b>1059.9</b></td><td>717.7</td><td>508.5</td><td>257.3</td><td>304.5</td><td>345.0</td></tr>
-  <tr><td>Inference — ResNet50 (img/s)</td><td><b>3139.4</b></td><td>1419.5</td><td>888.6</td><td>726.9</td><td>522.7</td><td>614.1</td></tr>
-  <tr><td>Inference — detection (FPS)</td><td><b>57.9</b></td><td>46.2</td><td>28.9</td><td>22.5</td><td>19.0</td><td>19.3</td></tr>
-  <tr><td>Inference — LLM gen (tok/s)</td><td>70.8</td><td><b>87.2</b></td><td>46.8</td><td>—</td><td>71.7</td><td>25.5</td></tr>
-  <tr><td>Data loading (img/s)</td><td>2483.8</td><td>2216.5</td><td>957.6</td><td>4805.0</td><td>4413.1</td><td><b>5297.3</b></td></tr>
+<table id="benchmark-results-table" style="min-width:960px;">
+  <caption class="visually-hidden">Measured benchmark results for the Sustainability Lab's seven GPU systems</caption>
+  <tr><th>Benchmark</th><th>Ramanujan</th><th>Bhaskar</th><th>Sustain</th><th>Aryabhata</th><th>Vikram</th><th>Mani</th><th>Kalpana</th></tr>
+  <tr><td>GPU</td><td>A100-SXM4-80GB</td><td>RTX A5000</td><td>RTX A4000</td><td>TITAN Xp</td><td>RTX A2000</td><td>GB10 (integrated Blackwell)</td><td>RTX PRO 6000 Blackwell Max-Q</td></tr>
+  <tr><td>Raw compute (TFLOPS, fp16)</td><td><b>269.7</b></td><td>89.2</td><td>61.3</td><td>8.7</td><td>26.4</td><td>96.2</td><td>195.6</td></tr>
+  <tr><td>Training — ResNet50 (img/s)</td><td>1059.9</td><td>717.7</td><td>508.5</td><td>257.3</td><td>304.5</td><td>345.0</td><td><b>2237.7</b></td></tr>
+  <tr><td>Inference — ResNet50 (img/s)</td><td>3139.4</td><td>1419.5</td><td>888.6</td><td>726.9</td><td>522.7</td><td>614.1</td><td><b>4419.3</b></td></tr>
+  <tr><td>Inference — detection (FPS)</td><td>57.9</td><td>46.2</td><td>28.9</td><td>22.5</td><td>19.0</td><td>19.3</td><td><b>123.8</b></td></tr>
+  <tr><td>Inference — LLM gen (tok/s)</td><td>70.8</td><td>87.2</td><td>46.8</td><td>—</td><td>71.7</td><td>25.5</td><td><b>248.5</b></td></tr>
+  <tr><td>Data loading (img/s)</td><td>2483.8</td><td>2216.5</td><td>957.6</td><td>4805.0</td><td>4413.1</td><td>5297.3</td><td><b>5761.5</b></td></tr>
 </table>
 </div>
 
-Raw compute (TFLOPS) and training throughput track the GPUs' real power most reliably — the A100 leads the GPU workloads overall, while Mani places second in measured FP16 matrix throughput. Small-batch inference (LLM tokens/sec, detection FPS) is latency-bound, so it can look flat on large GPUs and varies with concurrent load. Data loading primarily reflects the CPU, NVMe storage, and software pipeline rather than GPU performance. Numbers are point-in-time, single-GPU measurements; the TITAN Xp's LLM generation is omitted as its older (Pascal) architecture is impractically slow at FP16 generation.
+Raw compute (TFLOPS) tracks the GPUs' real power most reliably: the A100 still leads measured FP16 matrix throughput, with Kalpana second and Mani third. Kalpana leads every other workload, but part of that lead comes from outside the GPU. It ran a much newer software stack than the other servers, and its CPU is far faster per core (up to 4.4 GHz against Ramanujan's 2.35 GHz), which matters for small-batch work that waits on the CPU to launch each GPU step. Treat its LLM and detection numbers in particular as an upper bound on the GPU difference. Small-batch inference (LLM tokens/sec, detection FPS) is latency-bound, so it can look flat on large GPUs and varies with concurrent load. Data loading primarily reflects the CPU, NVMe storage, and software pipeline rather than GPU performance. Numbers are point-in-time, single-GPU measurements; the TITAN Xp's LLM generation is omitted as its older (Pascal) architecture is impractically slow at FP16 generation.
 
 
 ## Server Policy
