@@ -1,227 +1,109 @@
 ---
-title: "Lab Resources"
+title: "Compute"
+description-meta: "The Sustainability Lab's GPU servers and workstations at IIT Gandhinagar: specs, benchmarks, who each machine is named after, and how to get access."
 aliases:
   - ../computational-resources.html
 ---
 
-<head>
-</head>
+```{=html}
+<style>
+/* No child combinators here: Quarto escapes them inside page styles. */
+.mtable td:first-child { white-space: nowrap; }
+.mtable .mname { font-weight: 600; color: var(--ink); }
+.mtable .mtype { display: block; font-size: 12.5px; color: var(--muted); }
+.mtable .num { font-variant-numeric: tabular-nums; }
+.mtable .nw, .mtable .nw code { white-space: nowrap; }
+.mtable .best { font-weight: 700; color: var(--ink); }
+.cstats { display: flex; flex-wrap: wrap; gap: 8px 34px; margin: 18px 0 6px; padding: 12px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); }
+.cstats b { display: block; font: 700 26px var(--heading); letter-spacing: -.03em; line-height: 1.1; color: var(--ink); }
+.cstats span { font-size: 13px; color: var(--muted); }
+.namesakes .list-row { grid-template-columns: 150px minmax(0, 1fr); }
+.namesakes .list-row .d { color: var(--ink); font-weight: 600; font-size: 15px; }
+.namesakes .list-row .d span { display: block; font-weight: 400; color: var(--muted); font-size: 13.5px; }
+@media (max-width: 600px) { .namesakes .list-row { grid-template-columns: 1fr; gap: 2px; } }
+</style>
+```
 
-## Computational Resources
+The lab has seven GPU machines on campus, from a four-A100 server to two desktop workstations. Every table and chart on this page lists them from most to least powerful, by measured FP16 GPU compute summed over each machine's GPUs. To get an account, see the [server policy](#server-policy).
 
-IIT Gandhinagar has a number of computational resources available for research and teaching purposes. In addition, the department also has a number of workstations available for students and faculty members.
+```{=html}
+<div class="cstats">
+  <div><b>7</b><span>machines</span></div>
+  <div><b>12</b><span>GPUs</span></div>
+  <div><b>520 GB</b><span>dedicated GPU memory</span></div>
+  <div><b>+128 GB</b><span>unified memory on Mani</span></div>
+  <div><b>82 TB</b><span>shared NAS</span></div>
+</div>
+```
 
-The following is the list of computational resources in our lab apart from the institute and departmental resources.
+## Machines
 
-### Servers
-Our servers are named after Indian scientists and engineers, plus Sustain after the lab's focus on sustainability:
-
-- Ramanujan (रामानुजन): Srinivasa Ramanujan made groundbreaking contributions to number theory.
-- Kalpana (कल्पना): [Kalpana Chawla](https://www.nasa.gov/wp-content/uploads/2020/09/chawla_kalpana.pdf), the aerospace engineer from Karnal, Haryana, who became the first woman of Indian origin to fly in space. Before joining NASA's astronaut corps she worked on computational fluid dynamics at NASA Ames, so a compute server suits her name. She flew on Space Shuttle Columbia in 1997 (STS-87) and died with her six crewmates when Columbia broke up on re-entry on 1 February 2003 (STS-107).
-- Bhaskar (भास्कर): Bhaskar (aka Bhaskar II) is known for his work Siddhānta Shiromani (सिद्धांत शिरोमणि) which includes advances in algebra, calculus, and astronomy.
-- Sustain: named after the lab's focus on sustainability and energy research.
-
-<div class="benchmark-table-scroll" role="region" aria-label="Server specifications; scroll horizontally on small screens" tabindex="0">
-<table style="min-width:760px;">
-    <tr>
-        <th width=16%></th>
-        <th width=21%>Ramanujan</th>
-        <th width=21%>Kalpana</th>
-        <th width=21%>Bhaskar</th>
-        <th width=21%>Sustain</th>
-    </tr>
-    <tr>
-        <td>GPU</td>
-        <td>4 x NVIDIA A100-SXM4 (80 GB)</td>
-        <td>1 x NVIDIA RTX PRO 6000 Blackwell Max-Q (96 GB)</td>
-        <td>2 x NVIDIA RTX A5000 (24 GB)</td>
-        <td>2 x NVIDIA RTX A4000 (16 GB)</td>
-    </tr>
-    <tr>
-        <td>Total VRAM</td>
-        <td>320 GB</td>
-        <td>96 GB</td>
-        <td>48 GB</td>
-        <td>32 GB</td>
-    </tr>
-    <tr>
-        <td>CPU</td>
-        <td>2 x AMD EPYC 7452 (32-core) @ 2.35 GHz</td>
-        <td>AMD EPYC 9335 (32-core) @ 3.0 GHz, up to 4.4 GHz</td>
-        <td>Intel Xeon Gold 6326 (16-core) @ 2.90 GHz</td>
-        <td>2 x Intel Xeon Silver 4208 (8-core) @ 2.10 GHz</td>
-    </tr>
-    <tr>
-        <td>Number of CPUs</td>
-        <td>64</td>
-        <td>64</td>
-        <td>32</td>
-        <td>16</td>
-    </tr>
-    <tr>
-        <td>RAM</td>
-        <td>512 GB (16 x 32 GB)</td>
-        <td>192 GB DDR5 ECC</td>
-        <td>256 GB (4 x 64 GB)</td>
-        <td>192 GB (6 x 32 GB)</td>
-    </tr>
-    <tr>
-        <td>Storage</td>
-        <td>15 TB (RAID)</td>
-        <td>20 TB (4 TB NVMe SSD + 16 TB HDD)</td>
-        <td>11 TB (3 TB NVMe SSD + 8 TB HDD)</td>
-        <td>6.5 TB (SSD + HDD)</td>
-    </tr>
-    <tr>
-        <td>Large data</td>
-        <td><code>/home</code> (14 TB)</td>
-        <td><code>/data</code> (15 TB)</td>
-        <td><code>/DATA</code> (7.3 TB)</td>
-        <td><code>/data</code> (3.6 TB)</td>
-    </tr>
-    <tr>
-        <td>OS</td>
-        <td>Ubuntu 20.04</td>
-        <td>Ubuntu 24.04</td>
-        <td>Ubuntu 22.04</td>
-        <td>Ubuntu 20.04</td>
-    </tr>
+```{=html}
+<div class="table-wrap" role="region" aria-label="GPUs in each machine; scroll horizontally on small screens" tabindex="0">
+<table class="mtable" data-quarto-disable-processing="true" style="min-width:680px;">
+  <caption class="visually-hidden">Lab machines from most to least powerful, with their GPUs</caption>
+  <tr><th>Machine</th><th>GPUs</th><th>GPU memory</th><th>FP16 compute (TFLOPS)</th><th>Good for</th></tr>
+  <tr><td><span class="mname">Ramanujan</span><span class="mtype">Server</span></td><td>4 × NVIDIA A100 SXM4</td><td class="num">4 × 80 GB</td><td class="num">4 × 270</td><td>Multi-GPU training; the most GPU memory in total</td></tr>
+  <tr><td><span class="mname">Kalpana</span><span class="mtype">Server</span></td><td>1 × NVIDIA RTX PRO 6000 Blackwell Max-Q</td><td class="num">96 GB</td><td class="num">196</td><td>A large model on one GPU; FP8 and FP4; the newest CUDA</td></tr>
+  <tr><td><span class="mname">Bhaskar</span><span class="mtype">Server</span></td><td>2 × NVIDIA RTX A5000</td><td class="num">2 × 24 GB</td><td class="num">2 × 89</td><td>Everyday training and experiments</td></tr>
+  <tr><td><span class="mname">Sustain</span><span class="mtype">Server</span></td><td>2 × NVIDIA RTX A4000</td><td class="num">2 × 16 GB</td><td class="num">2 × 61</td><td>Everyday training and experiments</td></tr>
+  <tr><td><span class="mname">Mani</span><span class="mtype">DGX Spark</span></td><td>NVIDIA GB10 (integrated Blackwell)</td><td class="num">128 GB unified</td><td class="num">96</td><td>Models that need more than 96 GB in one memory pool, if they run on Arm64</td></tr>
+  <tr><td><span class="mname">Vikram</span><span class="mtype">Workstation</span></td><td>1 × NVIDIA RTX A2000</td><td class="num">12 GB</td><td class="num">26</td><td>Development and small jobs</td></tr>
+  <tr><td><span class="mname">Aryabhata</span><span class="mtype">Workstation</span></td><td>1 × NVIDIA TITAN Xp</td><td class="num">12 GB</td><td class="num">9</td><td>Light jobs; an older Pascal GPU without tensor cores</td></tr>
 </table>
 </div>
+```
 
-**Kalpana** arrived in November 2026. Its single 96 GB Blackwell GPU has more dedicated memory than any other one GPU in the lab and supports FP8 and FP4, which suits LLM and VLM inference and fine-tuning models that do not fit on an 80 GB A100. Ramanujan still has the most GPUs and the most total GPU memory, so it remains the machine for multi-GPU training. Ramanujan, Bhaskar and Sustain also mount the lab's shared 82 TB NAS under <code>/mnt</code>.
+FP16 compute is what our [benchmarks](#benchmarks) measured on one GPU of each machine; Ramanujan's total assumes its four A100s are alike.
 
-<br>
-
-<!-- ### Ramanujan
-
-| | |
-| -- | -- |
-| RAM | 512 GB (32 x 16) |
-| CPU | AMD EPYC 7452 32-Core Processor |
-| Number of CPUs | 64 |
-| GPU | NVIDIA A100-SXM4 (80 GB) |
-| Number of GPUs | 4 |
-
-### Sustain
-
-| | |
-| -- | -- |
-| RAM | 192 GB (32 x 6) |
-| CPU | Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz |
-| Number of CPUs | 16 |
-| GPU | NVIDIA RTX A4000 (16Gb) |
-| Number of GPUs | 2     | -->
-
-
-### Compact AI System
-
-Our NVIDIA DGX Spark is named **Mani** (मणि), after [Anna Mani](https://public.wmo.int/media/news/celebrating-pioneer-indian-meteorologist-anna-mani), the pioneering Indian physicist and meteorologist whose work on solar-radiation and wind-energy measurement closely reflects the lab's sustainability focus. The DGX Spark is a compact Arm64 AI system-on-chip rather than a conventional x86 server or discrete-GPU workstation, so we list it separately.
-
-Watch the four-minute India Science profile, [*Anna Mani: The Pioneer Indian Meteorologist*](https://www.youtube.com/watch?v=YkCtkZ4QwWo).
-
-<table style="width:75%;">
-    <tr>
-        <th style="width:25%;"></th>
-        <th style="width:50%;">Mani</th>
-    </tr>
-    <tr>
-        <td>System</td>
-        <td>NVIDIA DGX Spark</td>
-    </tr>
-    <tr>
-        <td>Processor</td>
-        <td>NVIDIA GB10 Grace Blackwell Superchip</td>
-    </tr>
-    <tr>
-        <td>CPU</td>
-        <td>20-core Arm (10 x Cortex-X925 + 10 x Cortex-A725)</td>
-    </tr>
-    <tr>
-        <td>GPU</td>
-        <td>Integrated NVIDIA Blackwell GPU (6,144 CUDA cores)</td>
-    </tr>
-    <tr>
-        <td>Unified memory</td>
-        <td>128 GB LPDDR5x shared coherently by CPU and GPU</td>
-    </tr>
-    <tr>
-        <td>Memory bandwidth</td>
-        <td>273 GB/s</td>
-    </tr>
-    <tr>
-        <td>Storage</td>
-        <td>4 TB NVMe M.2</td>
-    </tr>
-    <tr>
-        <td>AI tensor performance</td>
-        <td>Up to 1 PFLOP at FP4 with sparsity (theoretical peak)</td>
-    </tr>
-    <tr>
-        <td>Power</td>
-        <td>140 W GB10 TDP; 240 W power supply</td>
-    </tr>
+```{=html}
+<div class="table-wrap" role="region" aria-label="CPU, memory, storage and OS of each machine; scroll horizontally on small screens" tabindex="0">
+<table class="mtable" data-quarto-disable-processing="true" style="min-width:720px;">
+  <caption class="visually-hidden">CPU, memory, storage and operating system of each machine</caption>
+  <tr><th>Machine</th><th>CPU</th><th>RAM</th><th>Storage</th><th>Large data</th><th>OS</th></tr>
+  <tr><td><span class="mname">Ramanujan</span></td><td>2 × AMD EPYC 7452, 64 cores</td><td class="num">512 GB</td><td class="num">15 TB (RAID)</td><td class="nw"><code>/home</code> (14 TB)</td><td>Ubuntu 20.04</td></tr>
+  <tr><td><span class="mname">Kalpana</span></td><td>AMD EPYC 9335, 32 cores, up to 4.4 GHz</td><td class="num">192 GB</td><td class="num">4 TB NVMe + 16 TB HDD</td><td class="nw"><code>/data</code> (15 TB)</td><td>Ubuntu 24.04</td></tr>
+  <tr><td><span class="mname">Bhaskar</span></td><td>Intel Xeon Gold 6326, 16 cores</td><td class="num">256 GB</td><td class="num">3 TB NVMe + 8 TB HDD</td><td class="nw"><code>/DATA</code> (7.3 TB)</td><td>Ubuntu 22.04</td></tr>
+  <tr><td><span class="mname">Sustain</span></td><td>2 × Intel Xeon Silver 4208, 16 cores</td><td class="num">192 GB</td><td class="num">6.5 TB (SSD + HDD)</td><td class="nw"><code>/data</code> (3.6 TB)</td><td>Ubuntu 20.04</td></tr>
+  <tr><td><span class="mname">Mani</span></td><td>20-core Arm (10 × Cortex-X925 + 10 × Cortex-A725)</td><td class="num">128 GB, shared with the GPU</td><td class="num">4 TB NVMe</td><td>—</td><td>Ubuntu 24.04 (Arm64)</td></tr>
+  <tr><td><span class="mname">Vikram</span></td><td>Intel Core i9-14900, 24 cores</td><td class="num">64 GB</td><td class="num">4 TB NVMe</td><td>—</td><td>Ubuntu 22.04</td></tr>
+  <tr><td><span class="mname">Aryabhata</span></td><td>Intel Core i9-13900, 24 cores</td><td class="num">32 GB</td><td class="num">2 TB</td><td>—</td><td>—</td></tr>
 </table>
+</div>
+```
 
-**Memory and performance note.** Mani's 128 GB is coherent unified system memory shared by the CPU, integrated GPU, operating system, and applications; it is **not 128 GB of dedicated VRAM**. This gives a single GPU workload more addressable memory than any one GPU currently listed, which is especially useful for fitting large AI models, but less than 128 GB is available in practice. Ramanujan also retains more aggregate dedicated GPU memory (320 GB across four A100s). Memory capacity is not a speed rating: Mani's integrated GPU, 273 GB/s LPDDR5x bandwidth, Arm64 software requirements, and compact power envelope make it materially different from the discrete x86/GPU systems. Hardware figures follow [NVIDIA's DGX Spark specifications](https://docs.nvidia.com/dgx/dgx-spark/hardware.html).
+Ramanujan, Bhaskar and Sustain also mount the lab's shared 82 TB NAS under <code>/mnt</code>.
 
-<br>
+**Kalpana** arrived in November 2026. Its single 96 GB GPU has more dedicated memory than any other GPU in the lab, which suits LLM and VLM inference and fine-tuning models that do not fit on an 80 GB A100. It is the 300 W Max-Q edition of the RTX PRO 6000.
 
+**Mani** is an NVIDIA DGX Spark. Its 128 GB is unified memory shared by the CPU, GPU and operating system, not dedicated GPU memory, so somewhat less than 128 GB is free for a model. That still fits larger models than any single discrete GPU here, but its memory bandwidth (273 GB/s) is far below a discrete GPU's, and your software has to run on Arm64. See [NVIDIA's DGX Spark specifications](https://docs.nvidia.com/dgx/dgx-spark/hardware.html).
 
-### Workstations
+## Who they are named after
 
-Our workstations are named after Indian scientists: **Aryabhata** (आर्यभट), well-known for the concept of zero (शून्य) and the place value system, and **Vikram** (विक्रम), after [Vikram Sarabhai](https://en.wikipedia.org/wiki/Vikram_Sarabhai), the Ahmedabad physicist who founded the Physical Research Laboratory and India's space programme.
+Our machines are named after Indian scientists and engineers, plus Sustain after the lab's focus.
 
-<table style="width:75%;">
-    <tr>
-        <th style="width:25%;"></th>
-        <th style="width:25%;">Aryabhata</th>
-        <th style="width:25%;">Vikram</th>
-    </tr>
-    <tr>
-        <td>RAM</td>
-        <td>32 GB</td>
-        <td>64 GB</td>
-    </tr>
-    <tr>
-        <td>CPU</td>
-        <td>Intel Core i9-13900</td>
-        <td>Intel Core i9-14900</td>
-    </tr>
-    <tr>
-        <td>Storage</td>
-        <td>2 TB</td>
-        <td>4 TB</td> 
-    </tr>
-    <tr>
-        <td>Number of CPUs</td>
-        <td>24</td>
-        <td>32</td> 
-    </tr>
-    <tr>
-        <td>GPU</td>
-        <td>1 x NVIDIA RTX Titan XP (12 GB)</td>
-        <td>1 x NVIDIA RTX A2000 (12 GB)</td>
-    </tr>
-    <tr>
-        <td>Total VRAM</td>
-        <td>12 GB</td>
-        <td>12 GB</td>
-    </tr>
-</table>
+```{=html}
+<div class="namesakes">
+  <div class="list-row"><span class="d">Ramanujan<span>रामानुजन</span></span><span>Srinivasa Ramanujan, whose work transformed number theory.</span></div>
+  <div class="list-row"><span class="d">Kalpana<span>कल्पना</span></span><span><a href="https://www.nasa.gov/wp-content/uploads/2020/09/chawla_kalpana.pdf">Kalpana Chawla</a>, the aerospace engineer from Karnal, Haryana, who became the first woman of Indian origin to fly in space. Before joining NASA's astronaut corps she worked on computational fluid dynamics at NASA Ames, so a compute server suits her name. She flew on Space Shuttle Columbia in 1997 (STS-87) and died with her six crewmates when Columbia broke up on re-entry on 1 February 2003 (STS-107).</span></div>
+  <div class="list-row"><span class="d">Bhaskar<span>भास्कर</span></span><span>Bhaskara II, whose <i>Siddhānta Shiromani</i> (सिद्धांत शिरोमणि) includes advances in algebra, calculus and astronomy.</span></div>
+  <div class="list-row"><span class="d">Sustain</span><span>The lab's focus on sustainability and energy research.</span></div>
+  <div class="list-row"><span class="d">Mani<span>मणि</span></span><span><a href="https://public.wmo.int/media/news/celebrating-pioneer-indian-meteorologist-anna-mani">Anna Mani</a>, the pioneering Indian physicist and meteorologist whose work on measuring solar radiation and wind energy is close to the lab's own. Watch the four-minute India Science profile, <a href="https://www.youtube.com/watch?v=YkCtkZ4QwWo"><i>Anna Mani: The Pioneer Indian Meteorologist</i></a>.</span></div>
+  <div class="list-row"><span class="d">Vikram<span>विक्रम</span></span><span><a href="https://en.wikipedia.org/wiki/Vikram_Sarabhai">Vikram Sarabhai</a>, the Ahmedabad physicist who founded the Physical Research Laboratory and India's space programme.</span></div>
+  <div class="list-row"><span class="d">Aryabhata<span>आर्यभट</span></span><span>Aryabhata, known for the concept of zero (शून्य) and the place-value system.</span></div>
+</div>
+```
 
-<br>    
+## Benchmarks
 
-### Relative Performance
-
-Measured with our open [gpu-benchmark-suite](https://github.com/nipunbatra/gpu-benchmark-suite) using the same workload definitions on every machine, grouped into **raw compute**, **training**, **inference**, and **data-loading**. Mani's results were measured on 31 August 2026 with the current GB10-compatible Arm64 stack (NVIDIA PyTorch 25.11 and CUDA 13.0); the earlier machines used NVIDIA PyTorch 24.03 and CUDA 12.4. Its results are therefore a useful workload-level comparison, but not a strict common-software-stack comparison. These workloads fit within 12 GB, so they measure speed rather than Mani's distinctive ability to fit much larger models in its 128 GB unified-memory pool. Kalpana's results were measured on 29 November 2026 on an otherwise idle machine, outside Docker, with PyTorch 2.11 and CUDA 12.8 (the first CUDA release that supports its Blackwell GPU).
+We run the same workloads on every machine with our open [gpu-benchmark-suite](https://github.com/nipunbatra/gpu-benchmark-suite), on one GPU at a time. The workloads fit in 12 GB, so they measure speed, not how large a model a machine can hold.
 
 ```{=html}
 <figure class="benchmark-chart">
 <div class="benchmark-chart-scroll" role="region" aria-label="Interactive GPU benchmark chart; scroll horizontally on small screens" tabindex="0">
 <object class="benchmark-chart-object" data="/images/benchmarks.svg" type="image/svg+xml" role="document" title="Interactive comparison of Sustainability Lab GPU benchmarks" aria-describedby="benchmark-chart-caption" width="960" height="1494">
 <a href="/images/benchmarks.svg">
-<img src="/images/benchmarks.svg" width="960" height="1494" alt="Six benchmark metrics across Ramanujan, Bhaskar, Sustain, Aryabhata, Vikram, Mani, and Kalpana">
+<img src="/images/benchmarks.svg" width="960" height="1494" alt="Six benchmark metrics across Ramanujan, Kalpana, Bhaskar, Sustain, Mani, Vikram and Aryabhata">
 </a>
 </object>
 </div>
@@ -230,30 +112,35 @@ Measured with our open [gpu-benchmark-suite](https://github.com/nipunbatra/gpu-b
 <span class="benchmark-chart-links"><a href="/images/benchmarks.svg" target="_blank" rel="noopener">Open full-size interactive chart</a><a href="#benchmark-results-table">View the data table</a></span>
 </figcaption>
 </figure>
-```
 
-<div class="benchmark-table-scroll" role="region" aria-label="GPU benchmark results table; scroll horizontally on small screens" tabindex="0">
-<table id="benchmark-results-table" style="min-width:960px;">
-  <caption class="visually-hidden">Measured benchmark results for the Sustainability Lab's seven GPU systems</caption>
-  <tr><th>Benchmark</th><th>Ramanujan</th><th>Bhaskar</th><th>Sustain</th><th>Aryabhata</th><th>Vikram</th><th>Mani</th><th>Kalpana</th></tr>
-  <tr><td>GPU</td><td>A100-SXM4-80GB</td><td>RTX A5000</td><td>RTX A4000</td><td>TITAN Xp</td><td>RTX A2000</td><td>GB10 (integrated Blackwell)</td><td>RTX PRO 6000 Blackwell Max-Q</td></tr>
-  <tr><td>Raw compute (TFLOPS, fp16)</td><td><b>269.7</b></td><td>89.2</td><td>61.3</td><td>8.7</td><td>26.4</td><td>96.2</td><td>195.6</td></tr>
-  <tr><td>Training — ResNet50 (img/s)</td><td>1059.9</td><td>717.7</td><td>508.5</td><td>257.3</td><td>304.5</td><td>345.0</td><td><b>2237.7</b></td></tr>
-  <tr><td>Inference — ResNet50 (img/s)</td><td>3139.4</td><td>1419.5</td><td>888.6</td><td>726.9</td><td>522.7</td><td>614.1</td><td><b>4419.3</b></td></tr>
-  <tr><td>Inference — detection (FPS)</td><td>57.9</td><td>46.2</td><td>28.9</td><td>22.5</td><td>19.0</td><td>19.3</td><td><b>123.8</b></td></tr>
-  <tr><td>Inference — LLM gen (tok/s)</td><td>70.8</td><td>87.2</td><td>46.8</td><td>—</td><td>71.7</td><td>25.5</td><td><b>248.5</b></td></tr>
-  <tr><td>Data loading (img/s)</td><td>2483.8</td><td>2216.5</td><td>957.6</td><td>4805.0</td><td>4413.1</td><td>5297.3</td><td><b>5761.5</b></td></tr>
+<div class="table-wrap" role="region" aria-label="GPU benchmark results table; scroll horizontally on small screens" tabindex="0">
+<table id="benchmark-results-table" class="mtable" data-quarto-disable-processing="true" style="min-width:720px;">
+  <caption class="visually-hidden">Measured benchmark results for the lab's seven GPU machines, most powerful first; the best value in each column is bold</caption>
+  <tr><th>Machine</th><th>FP16 compute (TFLOPS)</th><th>Training, ResNet50 (img/s)</th><th>Inference, ResNet50 (img/s)</th><th>Detection (FPS)</th><th>LLM (tok/s)</th><th>Data loading (img/s)</th></tr>
+  <tr><td><span class="mname">Ramanujan</span><span class="mtype">A100</span></td><td class="num best">269.7</td><td class="num">1,059.9</td><td class="num">3,139.4</td><td class="num">57.9</td><td class="num">70.8</td><td class="num">2,483.8</td></tr>
+  <tr><td><span class="mname">Kalpana</span><span class="mtype">RTX PRO 6000 Max-Q</span></td><td class="num">195.6</td><td class="num best">2,237.7</td><td class="num best">4,419.3</td><td class="num best">123.8</td><td class="num best">248.5</td><td class="num best">5,761.5</td></tr>
+  <tr><td><span class="mname">Bhaskar</span><span class="mtype">RTX A5000</span></td><td class="num">89.2</td><td class="num">717.7</td><td class="num">1,419.5</td><td class="num">46.2</td><td class="num">87.2</td><td class="num">2,216.5</td></tr>
+  <tr><td><span class="mname">Sustain</span><span class="mtype">RTX A4000</span></td><td class="num">61.3</td><td class="num">508.5</td><td class="num">888.6</td><td class="num">28.9</td><td class="num">46.8</td><td class="num">957.6</td></tr>
+  <tr><td><span class="mname">Mani</span><span class="mtype">GB10</span></td><td class="num">96.2</td><td class="num">345.0</td><td class="num">614.1</td><td class="num">19.3</td><td class="num">25.5</td><td class="num">5,297.3</td></tr>
+  <tr><td><span class="mname">Vikram</span><span class="mtype">RTX A2000</span></td><td class="num">26.4</td><td class="num">304.5</td><td class="num">522.7</td><td class="num">19.0</td><td class="num">71.7</td><td class="num">4,413.1</td></tr>
+  <tr><td><span class="mname">Aryabhata</span><span class="mtype">TITAN Xp</span></td><td class="num">8.7</td><td class="num">257.3</td><td class="num">726.9</td><td class="num">22.5</td><td class="num">—</td><td class="num">4,805.0</td></tr>
 </table>
 </div>
+```
 
-Raw compute (TFLOPS) tracks the GPUs' real power most reliably: the A100 still leads measured FP16 matrix throughput, with Kalpana second and Mani third. Kalpana leads every other workload, but part of that lead comes from outside the GPU. It ran a much newer software stack than the other servers, and its CPU is far faster per core (up to 4.4 GHz against Ramanujan's 2.35 GHz), which matters for small-batch work that waits on the CPU to launch each GPU step. Treat its LLM and detection numbers in particular as an upper bound on the GPU difference. Small-batch inference (LLM tokens/sec, detection FPS) is latency-bound, so it can look flat on large GPUs and varies with concurrent load. Data loading primarily reflects the CPU, NVMe storage, and software pipeline rather than GPU performance. Numbers are point-in-time, single-GPU measurements; the TITAN Xp's LLM generation is omitted as its older (Pascal) architecture is impractically slow at FP16 generation.
+How to read these numbers:
 
+- **FP16 compute** is the cleanest measure of GPU power, and it sets the order on this page. Ramanujan's A100 leads; Kalpana is second.
+- **Kalpana leads every other workload**, but part of that lead comes from outside the GPU: a much newer software stack and a far faster CPU per core (up to 4.4 GHz against Ramanujan's 2.35 GHz). Small-batch LLM generation and detection mostly wait on the CPU to launch each GPU step, so treat Kalpana's numbers there as an upper bound on the GPU difference.
+- **Data loading** mostly reflects the CPU, storage and software, not the GPU, which is why the workstations do well.
+- **Software differs by machine.** Ramanujan, Bhaskar, Sustain, Vikram and Aryabhata ran in Docker with NVIDIA PyTorch 24.03 (CUDA 12.4). Mani ran NVIDIA PyTorch 25.11 (CUDA 13.0) on 31 August 2026. Kalpana ran outside Docker with PyTorch 2.11 and CUDA 12.8, the first CUDA release for its Blackwell GPU, on 29 November 2026 while otherwise idle. The numbers compare workloads, not identical software.
+- The TITAN Xp's LLM result is left out: its Pascal architecture is impractically slow at FP16 generation.
 
-## Server Policy
+## Server policy
 
 **How to get access**: Send an email to Dr. [Supin Gopi](mailto:supin.gopi@iitgn.ac.in), keeping Prof. [Nipun Batra](mailto:nipun.batra@iitgn.ac.in) in cc. Mention the following details in your request: i) server name; ii) purpose for access.
 
-**Don'ts**: 
+**Don'ts**:
 
 - Do not use the server for personal use or anything not related to the project. This includes any classwork or homework.
 - Do not share your server credentials with anyone else.
