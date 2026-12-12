@@ -1,0 +1,88 @@
+---
+title: "From Pull Requests to Publications"
+author: "Madhav Kanda"
+date: "2026-12-12"
+image: "../images/memories/summer24.jpg"
+---
+
+![Sustainability Lab group photo, summer 2024.](../images/memories/summer24.jpg){loading="lazy"}
+
+## How it all started
+
+My association with the Sustainability Lab started in the summer of 2022, towards the end of my second year at IIT Gandhinagar (IITGN). I was actually in Bangalore at the time, interning at IISc and working remotely with Prof. Nipun Batra.
+
+One of the first things I worked on with him was contributing to Kevin Murphy's Probabilistic Machine Learning (PML) book. This was also when I learnt how to make pull requests, contribute to an open-source repository, and navigate GitHub beyond the usual git add, git commit, and git push. I ended up getting an acknowledgement in the book, which, for a second-year undergraduate, was quite exciting!
+
+Little did I know that this would be the beginning of an association that would span the remainder of my undergraduate journey and well beyond it.
+
+## A rather ambitious course project
+
+After returning from IISc, I enrolled in Prof. Batra's Probabilistic Machine Learning course in my fifth semester. The course project was arguably one of the most challenging things I attempted during my entire B.Tech.
+
+The idea was to build a probabilistic inference library along the lines of BlackJAX. In hindsight, quite an ambitious undertaking for a course project!
+
+I still remember the long discussions Prof. Batra and I had about the maths behind different inference methods and how to implement them. One that stands out is variationally inferred parameterisation (VIP). There is something particularly humbling about thinking you understand an algorithm after reading a paper, only to realise how many gaps there are in your understanding when you actually sit down to implement it.
+
+What I particularly enjoyed was the depth to which these discussions would go. We would often find ourselves going back to the mathematical foundations of an algorithm to figure out how a seemingly small implementation detail should work.
+
+Somewhere along the way, I developed quite an interest in Bayesian inference and probabilistic machine learning.
+
+## From Gandhinagar to Finland
+
+This interest eventually led me to spend the summer of 2023, after my third year, at Aalto University in Finland, working with Prof. Aki Vehtari on Hamiltonian Monte Carlo.
+
+I believe I was among the first few students from IITGN to pursue a summer research internship in Finland. The PML course and project gave me the background I needed, and Prof. Batra's recommendation letter helped me get the internship.
+
+It was quite fascinating to find myself spending a summer in Finland working on some of the very ideas that I had been discussing with Prof. Batra in Gandhinagar a few months earlier.
+
+## What do brick kilns have to do with machine learning?
+
+Back from Finland, I found myself working on something quite different. How could we spot brick kilns in satellite images?
+
+The idea was to use active learning to minimise the amount of labelled satellite imagery required to accurately identify brick kilns across India.
+
+We had approximately 20 days to put together a submission for AAAI. What followed were frequent meetings in Prof. Batra's office, long hours in the AI lab, getting the code to work, running experiments and figuring out how to put everything together into a coherent manuscript, all while racing against a rather unforgiving deadline.
+
+We managed to submit the paper. It got rejected.
+
+Fortunately, that wasn't the end of the project. We continued working on it throughout the semester, and our work was subsequently accepted at the NeurIPS 2023 Workshop on Adaptive Experimental Design and Active Learning in the Real World.
+
+## Being on the other side of the classroom
+
+Brick kilns weren’t the only place we found a use for active learning. I also worked with Prof. Batra on SpiroActive, where we explored how to train models for wearable devices with fewer measurements from a clinical spirometer.
+
+Being a teaching assistant (TA) for Prof. Batra deserves a separate mention.
+
+Anyone who has taken a course with him would probably agree that a considerable amount of thought goes into his courses. Being on the other side of the classroom gives you a much better appreciation of just how much effort goes into making that happen.
+
+Prof. Batra is quite the perfectionist, and as a TA, you get to experience this firsthand! From the way an assignment is designed to how a question is worded and how a concept is presented to students, even the smallest details matter.
+
+I came to appreciate this attention to detail even more when I spent several semesters as a TA during my master's. A lot of what goes into making a course enjoyable and easy to follow happens behind the scenes, something I was quite oblivious to as a student.
+
+## Beyond research
+
+One of the things I appreciate the most about Prof. Batra is how invested he is in the growth of his students, even outside the projects they work on with him.
+
+During my final year, when I was applying for master's programmes, Prof. Batra was someone I could turn to throughout the application process. From reviewing my application materials and providing detailed feedback to writing recommendation letters and eventually helping me decide which university to attend, he was involved at practically every stage.
+
+I eventually chose the University of Illinois Urbana-Champaign (UIUC), for my MS in Computer Science.
+
+Looking back, I find it quite amusing that the person who helped me learn how to make a pull request in my second year was also helping me decide where to pursue my master's two years later.
+
+My experience at the Sustainability Lab would also be incomplete without mentioning the wonderful people I got to work with and learn from, including Saagar Parikh, Hitarth Gandhi, Aditi Agarwal, Suraj Jaiswal, Dhruv Patel, Rishabh Mondal, Vannsh Jani, Zeel B Patel, Ankita Kumari Jain and Nitish Sharma, among many others. Having people around you who are equally excited about solving problems makes the entire research experience a lot more enjoyable, especially when deadlines are around the corner!
+
+## A parting gift
+
+Towards the end of our undergraduate journey, Prof. Batra gifted each of us a book along with a personalised handwritten note. I received a copy of *Deep Work* by Cal Newport.
+
+I still have that note with me, and it remains one of my favourite keepsakes from IITGN. What made it particularly special was how well it captured aspects of my personality that Prof. Batra had observed over the two years we had worked together.
+
+I think the fact that he took the time to pick out a book and write a personalised note for each one of us speaks volumes about him as a mentor.
+
+## Looking back
+
+It has been over two years since I graduated from IITGN. During my master's at UIUC, I interned at Microsoft Research. I now work on making large language models more efficient at Capital One.
+
+If there's one piece of advice I would give to an undergraduate considering joining the Sustainability Lab, it would be to take up something that intimidates you a little. Some of the most rewarding experiences of my undergraduate years came from working on problems I was fairly underprepared for when I started.
+
+And if you happen to get an opportunity to work with Prof. Batra, make the most of it. There is a lot more to learn from him than machine learning.
