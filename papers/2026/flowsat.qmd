@@ -10,7 +10,8 @@ page-layout: article
 **BMVC 2026** · Digvijay Singh Parihar\*, Rishabh Mondal\*, Nipun Batra  
 *Equal contribution.
 
-[Read the paper](flowsat-bmvc2026.pdf){.btn .btn-primary}
+[BMVC paper (PDF)](https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01171.pdf){.btn .btn-primary}
+[Lab copy](flowsat-bmvc2026.pdf){.btn .btn-outline-primary}
 [Project and examples](https://dsp81.github.io/flowsat-satellite-image/){.btn .btn-outline-primary}
 [Code](https://github.com/sustainability-lab/flowsat-satellite-image){.btn .btn-outline-primary}
 [BibTeX](../bibtex/flowsat2026.bib){.btn .btn-outline-primary}

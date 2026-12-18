@@ -4,6 +4,15 @@
 #   photos: optional list of {src, alt}      press: optional list of {label, url} (media coverage)
 #   links: optional list of {label, url}
 #   film: optional one-line version (≤ 60 characters) for the lab film's "This quarter" card
+- when: 2026-12
+  type: paper
+  film: APERTURE accepted at ICLR 2027
+  text: '<a href="https://sustainability-lab.github.io/aperture/"><b>APERTURE</b></a>, by Rishabh Mondal, Nipun Batra and Utkarsh Mall, has been accepted at <b>ICLR 2027</b>. The <a href="https://youtu.be/YsW1SKVREFE">video</a> shows how the model zooms in on features such as cooling towers to identify industrial sites in satellite images.'
+  links:
+  - label: Project page
+    url: https://sustainability-lab.github.io/aperture/
+  - label: Paper
+    url: https://openreview.net/forum?id=KKXY4FEKLp
 - when: 2026-11
   type: other
   film: The December lab film, talk slides and talk video
@@ -38,6 +47,11 @@
   type: paper
   film: FlowSat at BMVC 2026, Signal Descriptors at IEEE DSAA 2026
   text: 'Two research announcements: <a href="/papers/2026/flowsat.html"><b>FlowSat</b></a> accepted at <b>BMVC 2026</b>, and <a href="/papers/2026/signal-descriptors.html"><b>Efficient Time Series SSL via Signal Descriptors</b></a> accepted for a <b>Short Presentation at IEEE DSAA 2026</b>. Paper PDFs, research summaries and code links are now available.'
+  links:
+  - label: FlowSat project
+    url: https://dsp81.github.io/flowsat-satellite-image/
+  - label: BMVC paper (PDF)
+    url: https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01171.pdf
 - when: 2026-06
   type: paper
   film: Oral at the MiLeTS workshop at KDD 2026

@@ -6,6 +6,26 @@
 #     so add one when the figure contains photos (see papers/README.md)
 #   award: optional short label, e.g. "Best Paper Runner-Up"
 #   selected: true to show it in the "Selected" strip on top (add short + venue_short)
+- title: 'APERTURE: Training-Free Multiscale Concept Bottlenecks for Fine-Grained Remote Sensing Recognition'
+  authors: Rishabh Mondal, Nipun Batra, Utkarsh Mall
+  venue: International Conference on Learning Representations (ICLR), 2027
+  year: 2027
+  type: paper
+  themes:
+  - earth
+  - methods
+  figure: /papers/2027/aperture.webp
+  figure_dark: /papers/2027/aperture.webp
+  summary: APERTURE searches satellite images at different scales for visible features and uses their scores to identify industrial facilities without task-specific training.
+  links:
+  - label: Project
+    url: https://sustainability-lab.github.io/aperture/
+  - label: Video
+    url: https://youtu.be/YsW1SKVREFE
+  - label: OpenReview
+    url: https://openreview.net/forum?id=KKXY4FEKLp
+  - label: BibTeX
+    url: /papers/bibtex/aperture2027.bib
 - title: 'FlowSat: Flow-Matching Diffusion Transformers with Metadata Conditioning for Satellite Image Generation'
   authors: Digvijay Singh Parihar*, Rishabh Mondal*, Nipun Batra
   venue: British Machine Vision Conference (BMVC), 2026
@@ -17,7 +37,7 @@
   summary: Flow-matching satellite image generation with geometry-aware acquisition metadata. *Equal contribution.
   links:
   - label: PDF
-    url: /papers/2026/flowsat-bmvc2026.pdf
+    url: https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01171.pdf
   - label: Summary
     url: /papers/2026/flowsat.html
   - label: Project

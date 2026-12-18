@@ -1,10 +1,18 @@
 # Sustainability Lab Publications
 
 **IIT Gandhinagar**  
-*Generated: 2026-09-20 18:03:43*  
-*Total Publications: 54*
+*Generated: 2026-12-18 11:35:16*  
+*Total Publications: 55*
 
 ---
+
+## 2027
+
+### APERTURE: Training-Free Multiscale Concept Bottlenecks for Fine-Grained Remote Sensing Recognition
+
+**Authors:** Mondal, Rishabh and Batra, Nipun and Mall, Utkarsh  
+**Venue:** *International Conference on Learning Representations*  
+**URL:** [Link](https://openreview.net/forum?id=KKXY4FEKLp)  
 
 ## 2026
 
@@ -35,7 +43,7 @@
 
 **Authors:** Parihar, Digvijay Singh and Mondal, Rishabh and Batra, Nipun  
 **Venue:** *British Machine Vision Conference (BMVC)*  
-**URL:** [Link](https://sustainability-lab.github.io/papers/2026/flowsat.html)  
+**URL:** [Link](https://bmvc2026.bmva.org/proceedings/papers/paper_01171/)  
 
 ### Efficient Time Series SSL via Signal Descriptors
 

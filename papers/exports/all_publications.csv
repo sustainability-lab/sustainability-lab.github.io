@@ -1,4 +1,5 @@
 Title,Authors,Year,Venue,Type,DOI,URL,Pages,Volume,Number
+APERTURE: Training-Free Multiscale Concept Bottlenecks for Fine-Grained Remote Sensing Recognition,"Mondal, Rishabh and Batra, Nipun and Mall, Utkarsh",2027,International Conference on Learning Representations,inproceedings,,https://openreview.net/forum?id=KKXY4FEKLp,,,
 "ThermEval: A Structured Benchmark for Evaluation of
          Vision-Language Models on Thermal Imagery","Shrivastava, Ayush and Gangani, Kirtan and Jain, Laksh and
           Goel, Mayank and Batra, Nipun",2026,"Proceedings of the 32nd ACM SIGKDD Conference on
@@ -9,7 +10,7 @@ Title,Authors,Year,Venue,Type,DOI,URL,Pages,Volume,Number
 NILMBench2026: A Benchmark for Energy Disaggregation,"Kuloor, Aayush and Singh, Anurag and Dhru, Harsh and Batra, Nipun",2026,"Proceedings of the 13th ACM International Conference on
              Systems for Energy-Efficient Buildings, Cities, and
              Transportation (BuildSys '26)",inproceedings,10.1145/3744256.3812587,,,,
-FlowSat: Flow-Matching Diffusion Transformers with Metadata Conditioning for Satellite Image Generation,"Parihar, Digvijay Singh and Mondal, Rishabh and Batra, Nipun",2026,British Machine Vision Conference (BMVC),inproceedings,,https://sustainability-lab.github.io/papers/2026/flowsat.html,,,
+FlowSat: Flow-Matching Diffusion Transformers with Metadata Conditioning for Satellite Image Generation,"Parihar, Digvijay Singh and Mondal, Rishabh and Batra, Nipun",2026,British Machine Vision Conference (BMVC),inproceedings,,https://bmvc2026.bmva.org/proceedings/papers/paper_01171/,,,
 Efficient Time Series SSL via Signal Descriptors,"Thacker, Parv and Shrivastava, Ayush and Batra, Nipun",2026,IEEE International Conference on Data Science and Advanced Analytics (DSAA),inproceedings,,https://sustainability-lab.github.io/papers/2026/signal-descriptors.html,,,
 VayuChat: An LLM-Powered Conversational Interface for Air Quality Data Analytics,"Acharya, Vedant and Pisharodi, Abhay and Mondal, Rishabh and Batra, Nipun",2025,Proceedings of the 13th ACM International Conference on Data Science (CODS 2025),inproceedings,,,,,
 VayuBench and VayuChat: Executable Benchmarking and Deployment of LLMs for Multi-Dataset Air Quality Analytics,"Acharya, Vedant and Pisharodi, Abhay and Pasi, Ratnesh and Mondal, Rishabh and Batra, Nipun",2025,ACM IKDD CODS 2025 - 13th International Conference on Data Science,inproceedings,,,,,
