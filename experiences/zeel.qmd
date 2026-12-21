@@ -1,0 +1,103 @@
+---
+title: "From Almost Dropping Out to Becoming a Senior Researcher"
+author: "Zeel B Patel"
+date: "2026-12-18"
+image: "../images/memories/2026-zeel-phd-students.jpeg"
+lightbox: true
+---
+
+### Background
+
+My family is from a small village in Gujarat, and I spent my first six years of school in a remote village in Kachchh. We lived in a mud house, and my mother would fetch water from a nearby well. Both my parents were teachers. My father would cycle to school to teach his students and then come home to teach me all my subjects, since the teachers at my school often didn't turn up. Things gradually improved when we moved to another village. I got to attend a better school, and we upgraded from a bicycle to a motorbike :) Ours was a fairly typical middle-class dream. My parents wanted me to study hard and have opportunities they never had.
+
+My parents made sure I went to the best school they could find for classes 11 and 12. Yet until I heard about the JEE in class 12, none of us at home knew what an IIT was. I qualified for JEE Advanced but couldn't clear it, so I went on to study mechanical engineering at a local private college. My father passed away in my second year and never got to see his dream for me come true. I deeply missed his guidance and support. From then on, my mother was my pillar of support, both financially and emotionally.
+
+It was only in my third year of engineering that I learnt about GATE and started preparing for it. I scored reasonably well, but by the final round of counselling, I'd almost given up hope of getting an M.Tech seat. That's when I got into the Smart Manufacturing programme at IIITDM Kancheepuram. Towards the end of my master's, I couldn't find a job through campus placements, so I started applying on my own. Around the same time, I appeared for PhD interviews at a few IITs. I cleared the written tests, but it didn't take the interviewers long to figure out how little I understood about machine learning. I took up a job in Chennai, where I got to apply some of the very concepts I'd struggled to explain in those interviews. Six months later, I tried again, and this time I got into IIT Gandhinagar. In fact, it was only after I was selected that I learnt that [Prof. Nipun Batra](https://nipunbatra.github.io/) would be my PhD advisor.
+
+Looking back, I didn't have the best of schooling in my early years or much guidance on how to get into an IIT. But my parents and I had that middle-class dream long before any of us had even heard of an IIT. We figured out the rest as we went along. It took a lot of hard work on my part and support from many people to make it possible.
+
+### The first year of my PhD
+
+I joined the Sustainability Lab in January 2020 and got married in February. IIT Gandhinagar has quite a bit of coursework for PhD students, but Prof. Nipun let me take fewer courses in my first semester so I'd have time to settle into married life. To give you an idea of how much personal interest Prof. Nipun took in our overall development as PhD students, he even made time to teach me how to write an effective email :)
+
+Initially, whenever Prof. Nipun gave me something to read and I couldn't understand it, my first instinct was to postpone our meeting. Rather than admit defeat, I felt I should keep trying to figure it out on my own. He pointed out that if I was struggling to understand something, that was all the more reason for us to meet and discuss it. Instead of solving that particular problem for me, he wanted to teach me how to approach such problems and understand them better.
+
+I remember showing him an equation while studying Gaussian processes and telling him I didn't understand any of it. He wanted to know *which part*. Now, I had just told him I didn't understand any of it! To answer him, I had to work my way through the equation until I could say, *I understand up to this point, but how did we get from here to the next step?* Looking back, I think my PhD training began in that meeting.
+
+Another way Prof. Nipun helped me understand a topic was by asking me to write about it. In March 2020, we wrote [my first blog post, on Bayesian linear regression](https://patel-zeel.github.io/blog/posts/2020-03-28-active_learning_with_bayesian_linear_regression.html). It took us eight to ten rounds of feedback before we were both happy with the post :) Writing it forced me to slow down, think through each step and then see if all the steps made sense together. Over time, I got into the habit of doing this both when writing papers and when tackling complex research problems.
+
+For my first research project, I worked with [Rishiraj Adhikary](https://sustainability-lab.github.io/experiences/rishiraj.html), who was a semester senior to me. He was studying what people were saying about air pollution on Twitter. I had never worked on a project of this calibre before, and our paper, [Vartalaap](https://doi.org/10.1145/3449170), was eventually accepted at a top conference. In the process, I learnt [how to write an abstract](https://sustainability-lab.github.io/handbook/writing-papers.html#abstract) and how much attention to detail went into preparing the tables and figures, the very first things we put in the draft.
+
+I particularly appreciate the way Prof. Nipun reviewed our papers, a process we followed till the end of my PhD. Instead of editing the draft directly, he would leave comments in red. By the time we got our first draft back, it was more red than black. Once we had addressed a suggestion, we would comment it out rather than delete it. That way, even much later, we could go back and see what he had pointed out and how we had addressed it. Given that we can only remember so much, I found this a very useful way to keep track of feedback and improve our work over time.
+
+By the end of my second semester, I was in a rather peculiar situation. I had spent a good part of the semester trying to reproduce [ADAIN (Cheng et al., AAAI 2018)](https://doi.org/10.1609/aaai.v32i1.11871) in PyTorch. At the time, ADAIN was a state-of-the-art machine learning model for estimating urban air pollution, so we wanted to see how our approach compared with it. Attention-based models weren't very common in our field back then, and [implementing this one](https://github.com/patel-zeel/AAAI22/blob/main/baselines/model.py) was quite a task for me. I was almost there by the time my grades came in. I did eventually get the model to work, but I did terribly in my courses. I had taken my coursework too lightly and overestimated how well I was doing. I had also isolated myself completely during COVID. Now I was facing the consequences.
+
+### The crisis
+
+Whether I could continue my PhD depended entirely on the three courses I had taken that semester. I needed a cumulative performance index (CPI) of at least 6 out of 10. I had done well in my first semester, but because of COVID, those courses had been graded pass/fail and didn't count towards my CPI. By switching my lowest-scoring course to pass/fail, I just about managed to reach 6. I could stay, but the institute would stop my scholarship for good.
+
+I wrote to Prof. Nipun taking full responsibility for this blunder. When I spoke to the head of my department, he told me there was nothing to be ashamed of and that I could take some time to consider other options. Until then, all I had been thinking about was whether the institute would let me continue. Now that I could, did I want to? I had been married for less than a year. How on earth was I going to manage without a stipend?
+
+For almost a week, I sat in Prof. Nipun's office going over the possibilities. He assured me that he had taken responsibility for me and would make sure I was in a good position even if I decided to leave. By the end of that week, I still had no idea how I would manage if I continued, but I was tired of being in two minds about it. I told him I wanted to continue and that I would manage somehow.
+
+It was only after I had made up my mind that Prof. Nipun told me he would fund my PhD. And he did, right up to the end. He had one condition, though: I couldn't leave those grades on my transcript. I repeated some courses and took others in place of the ones I had done poorly in. By the time I finished my coursework, my CPI had gone from 6 to 9.7. Soon after, I also cleared my PhD qualifying exam.
+
+### Finding my feet in the lab
+
+By the summer of 2021, we had gone from studying what people were saying about air pollution on Twitter ([Vartalaap](https://doi.org/10.1145/3449170)) to looking at how Indian newspapers covered the same issue ([Samachar](https://doi.org/10.1145/3530190.3534812)). We worked with [Dr. Sarath Guttikunda](https://urbanemissions.info/about-ueinfo/) of UrbanEmissions on both projects. I would spend most of my PhD working on air pollution, a subject I knew precious little about when I joined. Often, when I wasn't sure how to proceed, a conversation with Dr. Sarath would help me see what I was missing.
+
+In September that year, we submitted [our paper on estimating air quality](https://doi.org/10.1609/aaai.v36i11.21467) to AAAI 2022. This was the first time I had managed to get a non-stationary Gaussian process to work, and I was particularly happy that I had written [the entire implementation](https://github.com/patel-zeel/nsgp-torch) myself. All that effort I had put into reproducing ADAIN in my second semester came in handy here. That was how I learnt to implement models from scratch in PyTorch.
+
+The reviewers raised concerns about the limited number of experiments and the fact that we had tested our approach on only one dataset. During the rebuttal, we ran additional experiments, including tests on a second dataset. What I particularly liked was how we structured [our response](https://github.com/patel-zeel/AAAI22/blob/main/AuthorResponse.md). We grouped the comments by reviewer and put our reply right below each comment, so the reviewers could easily see how we had addressed their concerns. I picked up this habit from Prof. Nipun and followed the same practice years later in my final thesis rebuttal. Each examiner could see their exact comment and, right below it, what I had changed in my thesis to address it.
+
+On 2 December 2021, we got the news that our hard work had paid off. For me, getting a paper accepted at an A* conference for the first time, and that too as the first author, was a big deal at that stage of my PhD :)
+
+![Celebrating our AAAI 2022 acceptance in December 2021.](../images/memories/2021-AAAI.jpg){loading="lazy" width="620" fig-alt="Our group gathered on the lawn to celebrate the paper's acceptance."}
+
+### Five more minutes
+
+Prof. Nipun was keen that I get a chance to work closely with someone well established in machine learning. After we had reached out to quite a few people without much luck, [Dr. Ashish Tendulkar](https://www.cse.iitm.ac.in/~ashishvt/) at Google put us in touch with [Dr. Kevin Murphy](https://murphyk.github.io/), the author of the *Probabilistic Machine Learning* books. Kevin gave us half an hour to discuss a possible Google Summer of Code project. I was nervous about even speaking to the man, and here was Prof. Nipun helping me prepare a few extra slides to show him what we thought he could improve in his book :)
+
+We spent the half hour presenting what Kevin had asked for. Just as the meeting was about to end, Prof. Nipun casually asked if he had five more minutes. We pulled up the extra slides and showed Kevin how we could make a few of the illustrations in his book clearer. He liked the suggestions and wanted to know what else we had. Our half-hour meeting went on for an hour, and I eventually got selected. The way Prof. Nipun had prepared for those extra five minutes taught me a lot about making the most of an opportunity.
+
+I spent the summer of 2022 working on [pyprobml](https://github.com/probml/pyprobml), the code repository for Kevin's books. A large part of [my work](https://github.com/probml/pyprobml/commits/master/?author=patel-zeel) involved converting PyTorch code to [JAX](https://docs.jax.dev/en/latest/), a relatively new Python library Google had developed for high-performance computing. I also reorganised the repository to make it easier to maintain and added automated tests to catch problems early. I've written more about this and the library I developed, [BIJAX](https://github.com/patel-zeel/bijax), in [my Google Summer of Code report](https://github.com/patel-zeel/gsoc22/blob/main/gsoc22.md). What I really liked about our lab was how an opportunity for one person often became a chance for others to learn as well. [Karm Patel](https://sustainability-lab.github.io/experiences/karm.html), [Aadesh Desai](https://sustainability-lab.github.io/experiences/aadesh.html), [Ankita Jain](https://sustainability-lab.github.io/experiences/ankita.html), [Madhav Kanda](https://sustainability-lab.github.io/experiences/madhav.html) and others from our lab contributed to Kevin's book. For our summer interns, converting the code to JAX and recreating the figures was a chance to understand the concepts behind them better. As for me, I had hoped to discuss my own research with Kevin once in a while. He set aside time for us every week, gave detailed feedback and often pointed me to work I didn't even know existed. I eventually got to co-author the *Active Learning* section of [*Probabilistic Machine Learning: Advanced Topics*](https://probml.github.io/pml-book/book2.html) with Kevin.
+
+### Being one of the seniors
+
+In the autumn of 2022, I got to teach [Probabilistic Machine Learning](https://nipunbatra.github.io/pml2022/) alongside Prof. Nipun as a Graduate Teaching Fellow. I received the Outstanding Graduate Teaching Fellow award for the course. What made me particularly happy was that the students themselves voted for the award. It was nice to know that they liked the way I taught :)
+
+In our lab, the PhD students worked closely with the B.Tech and M.Tech students. I think we learnt as much from mentoring them as they did from working with us. We got to spend quite a bit of time with Prof. Nipun, and he would often ask us how the students we worked with were doing. To give him a fair answer, we had to know more than how far along their projects were. What had they learnt in the process, both academically and otherwise? Where did they still need help? In a way, we were a bridge between them and Prof. Nipun. It was quite a responsibility, as taking it lightly could affect somebody else's future.
+
+![With Prof. Nipun and the batch of 2023, May 2023.](../images/memories/2023-group.jpg){loading="lazy" fig-alt="Nine of us standing in front of the whiteboard in the lab."}
+
+When [Rishabh Mondal](https://rishabh-mondal.github.io/) joined us as a PhD student in 2023, I had a good time giving him some random *gyan* every now and then :) I was happy to help him get started on a project to [detect brick kilns in satellite images](https://sustainability-lab.github.io/brick-kilns/). Two years later, [our paper on SentinelKilnDB](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9ab8bb568825d49ce31aa87b7e2f4ad7-Abstract-Datasets_and_Benchmarks_Track.html) was accepted in the Datasets and Benchmarks Track at NeurIPS 2025, with Rishabh as the first author.
+
+On the day I went to collect my PhD degree, [Vannsh Jani](https://sustainability-lab.github.io/experiences/vannsh.html) was there with his father to collect his degree too. I was already sitting in my car when I saw them walk past in the parking lot and called out to say hello. A few seconds later, his father walked back towards my car and stopped right in front of it. I got out, and what he said has stayed with me ever since: "Thank you for mentoring my son. He speaks highly of you." That was one of my proudest moments as a senior PhD student. I felt I had been able to carry forward, in my own small way, something Prof. Nipun had always encouraged in our lab: growing together rather than at each other's expense.
+
+### Continuing the good work
+
+In my first AAAI paper, we tried to answer a question that was fairly simple to explain: given the readings from a few air quality monitors in a city, how well could we estimate the air quality in places where we didn't have a monitor? Towards the end of my PhD, I was working on the other side of the problem. If we could afford to install a few more monitors, [where should we put them?](https://sustainability-lab.github.io/gdmi/)
+
+The idea for this paper came to me as I started connecting the dots between a few things I had worked on over the years. In machine learning, we routinely let a model learn the values of its parameters. Why couldn't we let it learn the latitude and longitude of the new monitors as well? That way, instead of going through a long list of possible locations and picking one at a time, we could work out where to place all the monitors together.
+
+I worked on this idea with Vinayak Rana and Prof. Nipun, and [our paper](https://doi.org/10.1609/aaai.v40i46.41257) was accepted at AAAI 2026. Prof. Nipun told me he felt this was the most technically sound work to come out of our lab till then. Coming from him, that meant a lot to me. I was quite happy with the work I had put into this paper, and it was particularly satisfying to see it become the final chapter of my thesis :)
+
+### Landing my dream job
+
+Prof. Nipun started nudging me to apply for fellowships right from the first year of my PhD. I remember applying for the TCS fellowship when I didn't even know how to write a research proposal. I needed quite a bit of help from him to put one together and submit it. We kept at it year after year, applying for fellowships from Google, Microsoft and a few other places. I was quite sure I stood very little chance. What I liked about Prof. Nipun's approach was that he didn't feel the need to convince me otherwise. He just wanted me to apply.
+
+On 17 June 2024, we got quite a pleasant shock. I had received the [Microsoft Research India PhD Award](https://www.microsoft.com/en-us/research/academic-program/microsoft-research-india-phd-award/2024-awardees/), an unrestricted grant of ten lakh rupees that I could use for conference travel or to supplement my stipend. Until then, I hadn't heard of a PhD student from a relatively young IIT like ours receiving this award.
+
+More good news followed when I received an offer to [join Microsoft Research India as a postdoc](https://x.com/patel_zeel_/status/1943594944871989445). I had never quite pictured myself working there. I joined in July 2025 while I was still finishing my thesis, which I [defended on 4 February 2026](https://www.youtube.com/watch?v=f557w_T_0HI).
+
+::: {layout-ncol=2}
+![With my labmates after my PhD defence.](../images/memories/2026-zeel-phd-students.jpeg){loading="lazy" fig-alt="Five of us together outside on campus after my PhD defence."}
+
+![Celebrating with the lab's research fellows, M.Tech students and PhD students.](../images/memories/2026-zeel-phd-jrfs-mtech.jpeg){loading="lazy" fig-alt="Research fellows, M.Tech and PhD students together on campus at night."}
+:::
+
+I worked hard to make a place for myself at Microsoft Research. On 14 December 2026, less than a year and a half after joining as a postdoc, I started as a [Senior Researcher](https://x.com/patel_zeel_/status/2130756406840270869).
+
+Today, I get to work with some of the best minds in India. It's here at Microsoft Research that I appreciate just how much I learnt from Prof. Nipun, both technically and otherwise. I draw on those skills every day, and I'm sure they'll serve me well for years to come. I have no regrets about doing my PhD at a relatively young IIT. Even if I had done my PhD with one of the biggest names in my field, I honestly don't think I would have ended up in a better place than I am in today. I couldn't have asked for a better advisor than Prof. Nipun Batra. I know people often say this about their advisors, but my current position is proof of how much I've benefited from his guidance.
+
+As I look back on my PhD, I realise how much Prof. Nipun did to see me succeed, well beyond his responsibilities as my advisor and anything I had expected of him. I still think about that week in his office. Even before he knew whether I would continue my PhD, he wanted to make sure I would be okay either way. People often refer to a PhD advisor as an *academic father*. In my case, I can't think of a better way to describe him.
