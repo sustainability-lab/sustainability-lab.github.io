@@ -82,9 +82,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-website','listing-format','listing-execute','listing-language','listing-page-layout','listing-toc','listing-title','listing-author','listing-date','listing-path','listing-outputHref','listing-date-modified','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-image',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-project','listing-website','listing-format','listing-execute','listing-language','listing-page-layout','listing-toc','listing-title','listing-author','listing-date','listing-path','listing-outputHref','listing-date-modified','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-image','listing-lightbox',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-execute","listing-language","listing-page-layout","listing-toc","listing-title","listing-author","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-execute","listing-language","listing-page-layout","listing-toc","listing-title","listing-author","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image","listing-lightbox"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -218,6 +218,9 @@ window.Quarto = {
   <p class="small muted">Graduating? Add your story as <code>experiences/&lt;firstname&gt;.qmd</code> (copy an existing one).</p>
 <div id="listing-story-list" class="quarto-listing quarto-listing-container-custom">
 <div class="stories">
+<div class="story">
+<a href="./experiences/zeel.html"><img src="./images/memories/2026-zeel-phd-students.jpeg" alt="" loading="lazy"><b>From Almost Dropping Out to Becoming a Senior Researcher</b><span class="by">Zeel B Patel · December 18, 2026</span></a>
+</div>
 <div class="story">
 <a href="./experiences/madhav.html"><img src="./images/memories/summer24.jpg" alt="" loading="lazy"><b>From Pull Requests to Publications</b><span class="by">Madhav Kanda · December 12, 2026</span></a>
 </div>
