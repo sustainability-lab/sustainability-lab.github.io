@@ -52,6 +52,7 @@ aliases:
     <li><a href="meetings.html">Meetings</a></li>
     <li><a href="reading.html">Reading group</a></li>
     <li><a href="writing-papers.html">Writing papers</a></li>
+    <li><a href="writing-papers.html#citation-checks">Checking citations and BibTeX</a></li>
     <li><a href="hero-figures.html">Making hero figures</a></li>
     <li><a href="method-figures.html">Making method figures</a></li>
     <li><a href="posters.html">Posters</a></li>
