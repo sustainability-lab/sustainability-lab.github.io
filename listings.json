@@ -1,6 +1,10 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/news.html",
+    "items": []
+  },
+  {
+    "listing": "/experiences.html",
     "items": [
       "/experiences/zeel.html",
       "/experiences/madhav.html",
@@ -26,11 +30,7 @@
     ]
   },
   {
-    "listing": "/join.html",
-    "items": []
-  },
-  {
-    "listing": "/people.html",
+    "listing": "/index.html",
     "items": [
       "/experiences/zeel.html",
       "/experiences/madhav.html",
@@ -64,7 +64,7 @@
     "items": []
   },
   {
-    "listing": "/experiences.html",
+    "listing": "/people.html",
     "items": [
       "/experiences/zeel.html",
       "/experiences/madhav.html",
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "listing": "/news.html",
+    "listing": "/join.html",
     "items": []
   }
 ]
