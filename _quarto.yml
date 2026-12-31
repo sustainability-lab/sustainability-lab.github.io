@@ -13,7 +13,7 @@ website:
   site-url: https://sustainability-lab.github.io
   description: "AI-driven research for a sustainable future at IIT Gandhinagar, led by Prof. Nipun Batra. PhD, postdoc, and internship openings in AI for sustainability, health sensing, energy analytics, and environmental monitoring."
   favicon: /images/brand/favicon.svg
-  image: /images/logo.png
+  image: /images/brand/lab-preview.png
   open-graph: true
   twitter-card:
     creator: "@nipun_batra"
