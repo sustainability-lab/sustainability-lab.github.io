@@ -226,6 +226,7 @@ window.Quarto = {
   <li><a href="#background" id="toc-background" class="nav-link" data-scroll-target="#background">Background</a></li>
   <li><a href="#related-work" id="toc-related-work" class="nav-link" data-scroll-target="#related-work">Related work</a></li>
   </ul></li>
+  <li><a href="#citation-checks" id="toc-citation-checks" class="nav-link" data-scroll-target="#citation-checks">Checking citations and BibTeX</a></li>
   <li><a href="#method" id="toc-method" class="nav-link" data-scroll-target="#method">Method</a></li>
   <li><a href="#evaluation" id="toc-evaluation" class="nav-link" data-scroll-target="#evaluation">Evaluation</a>
   <ul class="collapse">
@@ -1067,6 +1068,13 @@ Using an AI agent?
 <li><strong>Hedge every “first”.</strong> Write “to our knowledge, no prior work …”, and only after a real search. Cite only papers you have read.</li>
 </ul>
 </section>
+</section>
+<section id="citation-checks" class="level2">
+<h2 class="anchored" data-anchor-id="citation-checks">Checking citations and BibTeX</h2>
+<p><strong>Rule of thumb: use Google Scholar to find the paper and the publisher or conference proceedings to cite it.</strong> If there’s no official BibTeX, use <a href="https://dblp.org/">DBLP</a> or Scholar and check the title, author order, venue, year and pages against the paper. <a href="https://www.zotero.org/support/adding_items_to_zotero">Zotero explains why the source matters</a>.</p>
+<p>Include a DOI only if it resolves to the version you’re citing. For example, use <a href="https://proceedings.mlr.press/v119/koh20a.html">PMLR’s BibTeX for <em>Concept Bottleneck Models</em></a>. You can rename the key to <code>koh2020concept</code>. PMLR lists no DOI, so keep the proceedings URL. The <a href="https://doi.org/10.48550/arXiv.2007.04612">arXiv DOI</a> belongs to the preprint.</p>
+<p><strong>Before submission</strong>, inspect the compiled bibliography and read the passage that supports each claim. <a href="https://apps.crossref.org/SimpleTextQuery">Crossref</a> can find DOIs, <a href="https://github.com/the-aurora-lab/reference-verifier">Reference Verifier</a> checks a bibliography, and <a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">Antigravity’s Citation Checker</a> can flag unsupported claims. Verify flags yourself. Keep confidential material out of external tools.</p>
+<p><a href="https://icml.cc/Conferences/2027/PeerReviewEthics">ICML 2027</a> lists hallucinated references as grounds for desk rejection. Two citation keys for the same real paper are not a hallucination.</p>
 </section>
 <section id="method" class="level2">
 <h2 class="anchored" data-anchor-id="method">Method</h2>
@@ -2286,6 +2294,7 @@ Using an AI agent?
 <li><label><input type="checkbox">Figure 1 sits on page 1 and shows the problem, the idea and the payoff in ten seconds (<a href="../handbook/hero-figures.html#checklist">checklist</a>).</label></li>
 <li><label><input type="checkbox">Every baseline got its best chance, and no headline cell is empty.</label></li>
 <li><label><input type="checkbox">Every number in the text matches its table or figure.</label></li>
+<li><label><input type="checkbox"><a href="#citation-checks">Check citations</a>: each source supports the claim, each DOI points to the right version and the compiled bibliography is complete.</label></li>
 <li><label><input type="checkbox">Every reference uses <code>\cref</code>, including references to the supplement.</label></li>
 <li><label><input type="checkbox">All figures share one colour code, are colour-blind safe, and have text of at least 6–7 pt.</label></li>
 <li><label><input type="checkbox">No symbol stands for two things.</label></li>
