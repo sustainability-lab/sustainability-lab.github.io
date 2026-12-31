@@ -1,6 +1,27 @@
 # Lab photos, newest first. src: image in images/memories/. caption: one line; description: shown in the full-screen view.
 # home: true shows the photo in the "Life in the lab" mosaic on the homepage (keep it to five; the first one is shown large).
 - year: 2026
+  month: December 2026
+  src: /images/memories/2026-amarjeet-group.jpg
+  title: Dr Amarjeet Singh with the lab
+  caption: The team with Dr Amarjeet Singh on the terrace at IIT Gandhinagar.
+  description: The team with Dr Amarjeet Singh on the terrace at IIT Gandhinagar. 31 December 2026. Photo by Durgesh Mishra.
+  when: 31 December 2026
+- year: 2026
+  month: December 2026
+  src: /images/memories/2026-amarjeet-adviser.jpg
+  title: Nipun Batra and his PhD advisor
+  caption: Nipun Batra with Dr Amarjeet Singh at IIT Gandhinagar.
+  description: Nipun Batra with Dr Amarjeet Singh at IIT Gandhinagar. 31 December 2026. Photo by Durgesh Mishra.
+  when: 31 December 2026
+- year: 2026
+  month: December 2026
+  src: /images/memories/2026-amarjeet-lab.jpg
+  title: Inside the Sustainability Lab
+  caption: Dr Amarjeet Singh and the team in front of the lab’s research posters.
+  description: Dr Amarjeet Singh and the team in front of the lab’s research posters. 31 December 2026. Photo by Durgesh Mishra.
+  when: 31 December 2026
+- year: 2026
   month: February 2026
   src: /images/memories/2026-zeel-phd-committee.jpeg
   title: Zeel's PhD Defence - With Committee

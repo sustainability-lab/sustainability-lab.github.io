@@ -5,6 +5,16 @@
 #   links: optional list of {label, url}
 #   film: optional one-line version (≤ 60 characters) for the lab film's "This quarter" card
 - when: 2026-12
+  type: event
+  text: 'On 31 December, Dr Amarjeet Singh, Nipun Batra’s PhD advisor, visited the Sustainability Lab at IIT Gandhinagar and met our students.'
+  photos:
+  - src: /images/memories/2026-amarjeet-group.jpg
+    alt: The team with Dr Amarjeet Singh on the terrace at IIT Gandhinagar.
+  - src: /images/memories/2026-amarjeet-adviser.jpg
+    alt: Nipun Batra with Dr Amarjeet Singh at IIT Gandhinagar.
+  - src: /images/memories/2026-amarjeet-lab.jpg
+    alt: Dr Amarjeet Singh and the team in front of the lab’s research posters.
+- when: 2026-12
   type: paper
   film: APERTURE accepted at ICLR 2027
   text: '<a href="https://sustainability-lab.github.io/aperture/"><b>APERTURE</b></a>, by Rishabh Mondal, Nipun Batra and Utkarsh Mall, has been accepted at <b>ICLR 2027</b>. The <a href="https://youtu.be/YsW1SKVREFE">video</a> shows how the model zooms in on features such as cooling towers to identify industrial sites in satellite images.'
