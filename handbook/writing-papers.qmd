@@ -577,11 +577,11 @@ We now categorize prior work by *what it needs to learn a new species*.
 
 ## Checking citations and BibTeX {#citation-checks}
 
-**Rule of thumb: use Google Scholar to find the paper and the publisher or conference proceedings to cite it.** If there’s no official BibTeX, use [DBLP](https://dblp.org/) or Scholar and check the title, author order, venue, year and pages against the paper. [Zotero explains why the source matters](https://www.zotero.org/support/adding_items_to_zotero).
+**Rule of thumb: use Google Scholar to find the paper and the publisher or conference proceedings to cite it.** If a conference or journal version exists, cite it instead of arXiv. If there’s no official BibTeX, use [DBLP](https://dblp.org/) or Scholar and check the title, author order, venue, year and pages against the paper. [Zotero explains why the source matters](https://www.zotero.org/support/adding_items_to_zotero).
 
 Include a DOI only if it resolves to the version you’re citing. For example, use [PMLR’s BibTeX for *Concept Bottleneck Models*](https://proceedings.mlr.press/v119/koh20a.html). You can rename the key to `koh2020concept`. PMLR lists no DOI, so keep the proceedings URL. The [arXiv DOI](https://doi.org/10.48550/arXiv.2007.04612) belongs to the preprint.
 
-**Before submission**, inspect the compiled bibliography and read the passage that supports each claim. [Crossref](https://apps.crossref.org/SimpleTextQuery) can find DOIs, [Reference Verifier](https://github.com/the-aurora-lab/reference-verifier) checks a bibliography, and [Antigravity’s Citation Checker](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) can flag unsupported claims. Verify flags yourself. Keep confidential material out of external tools.
+**Before submission**, inspect the compiled bibliography and read the passage that supports each claim. [Crossref](https://apps.crossref.org/SimpleTextQuery) can find DOIs, [Reference Verifier](https://github.com/the-aurora-lab/reference-verifier) checks a bibliography, and [Google DeepMind’s Citation Checker in Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) can flag unsupported claims. Verify flags yourself. Keep confidential material out of external tools.
 
 [ICML 2027](https://icml.cc/Conferences/2027/PeerReviewEthics) lists hallucinated references as grounds for desk rejection. Two citation keys for the same real paper are not a hallucination.
 
@@ -1550,7 +1550,7 @@ To change a rule, open a pull request on the repository, and update this page to
 - [ ] Figure 1 sits on page 1 and shows the problem, the idea and the payoff in ten seconds ([checklist](hero-figures.qmd#checklist)).
 - [ ] Every baseline got its best chance, and no headline cell is empty.
 - [ ] Every number in the text matches its table or figure.
-- [ ] [Check citations](#citation-checks): each source supports the claim, each DOI points to the right version and the compiled bibliography is complete.
+- [ ] [Check citations](#citation-checks): cite the published version when available, check each claim against the source, and confirm each DOI points to the right version and the compiled bibliography is complete.
 - [ ] Every reference uses `\cref`, including references to the supplement.
 - [ ] All figures share one colour code, are colour-blind safe, and have text of at least 6–7 pt.
 - [ ] No symbol stands for two things.
